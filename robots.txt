@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /badar/
+Disallow: /badar/register.html
+Sitemap: https://ccasiisxilwa-hue.github.io/sitemap.xml
